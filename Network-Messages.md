@@ -10,7 +10,10 @@ example_message = {
   client=networkclientnumber, --int reference to the sender's index in server_peerlist
 }
 ```
-* **chan** is the string 
+* **chan** `string` is the the message type, or "channel" -- directly corresponds to the callback method used.
+* **data** `table` is a table that contains all the data to be used by the callback method.
+* **client** `int` is the clientid of the person sending the message, which references their position in the `server_peerlist`. A clientid of 0 means that the client has not connected previously.
+
 # Server -> Client Messages
 * **connected** is an acknowledgement to the c-s message `connect` that provides the info necessary for a client to find its place relative to the server.
     * **Arguments**
