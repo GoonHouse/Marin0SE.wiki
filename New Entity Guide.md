@@ -6,6 +6,13 @@ require "entityclassname"
 ```
 * **/main.lua:love.load():entityclassnamequads{}** Define the quads of your entity with the rest of the quads.
 * **/main.lua:love.load():imagelist{}** Insert a string here that corresponds to the **entityclassname**, it will automatically be processed into the global **defaultentityclassnameimg** that is an Image loaded from **/graphics/DEFAULT/entityclassname.png**. This will then be assigned to **entityclassnameimg**, which is the one you should reference in your entity.
+* **/game.lua:game_draw():scenedraw()** Inside scenedraw, _which is a function declared inside game_draw_, you'll need to manually invoke your draw method:
+```lua
+--Orgates
+for i, v in pairs(objects["orgate"]) do
+	v:draw()
+end
+```
 * **/game.lua:loadlevel():objects** You'll need to instantiate your class in here, like this: 
 ```lua
 objects["entityclassname"] = {}
