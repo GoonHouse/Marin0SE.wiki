@@ -1,7 +1,5 @@
-# Overview
+# Important Codepoints
 If you're adding custom entities you'll need to know the following parts of the code to put everything in the right spots.
-
-# Entities With RightClick Values
 * **/main.lua:love.load()** Add a require somewhere with the rest of them.
 ```lua
 require "entityclassname"
@@ -43,6 +41,7 @@ rightclickmenues.entityclassname = {
 	{t="directionbuttons", hor=true, ver=true, default="ver"}, 
 }
 ```
+**WARNING:** If you use _t="submenu"_ with _actualvalue=true_, _default_ should be the string value because when the object is placed by the editor it pulls the default and does not translate indexes to values.
 * **/entityclassname.lua:init(x, y, r)** When loadmap is happening, it calls entityclassname:new() which wraps this. You need to have at least _x_ and _y_ for its position and _r_ for any additional data that is given to it from the rightclick menu in the editor. Here is an example of how _r_ is handled in code:
 ```lua
 --Input list
