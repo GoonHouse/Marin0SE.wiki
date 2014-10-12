@@ -2,7 +2,8 @@
 Maurice thought it was more important to brokenly implement gravity gel than it was to implement water so here I am documenting important things while I did that.
 
 # Important Codepoints
-* **/game.lua:drawlevel()** Your gel needs to be represented, so do some of that. Find a block like the following and make yourself at home:
+* **/variables.lua:numgeltypes** If you don't increment this, then your new gel won't get drawn. That would be terrible!
+* **/game.lua:drawlevel()** Your gel needs to be represented, so do some of that. * Find a block like the following and make yourself at home:
 ```lua
 elseif i == 5 then
 	img = gel5groundimg
