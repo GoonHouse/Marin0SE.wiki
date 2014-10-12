@@ -3,6 +3,8 @@ All arguments are in order. If there are none listed then it has none.
 
 ## Game
 * **GameLoaded** is called at the end of `menu_load()`, which is after the intro.
+* **GameConsoleOpened** is called whenever the cupid console is opened.
+* **GameConsoleClosed** is called whenever the cupid console is closed.
 * **GameOnlineMenuLoaded** is called at the end of `onlinemenu_load()`, which is necessary for some initialization.
 
 ## Server
