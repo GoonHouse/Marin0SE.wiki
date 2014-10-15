@@ -26,7 +26,7 @@ It is very confusing for the bottom side of a block to act like a coin and for t
 * **Kill** `direction table` _default: false_ If true, will outright destroy an unprotected player when they come in contact akin to that of the hurt block.
 * **ItemBlock** `direction table` _default: false_ If true, will give the player what is in the contents of the block; by default if nothing is in it, a single coin.
 * **Bump** `direction table` _default: false_ If true, when the player comes in contact with this, it will turn into whatever is the bump target.
-* **Climbable** `direction table` _default: false_ If true, The player can climb upon this tile in the directions allowed.
+* **Climable** `direction table` _default: false_ If true, The player can climb upon this tile in the directions allowed.
 
 ***
 
