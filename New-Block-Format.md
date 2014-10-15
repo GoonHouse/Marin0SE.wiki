@@ -22,12 +22,16 @@ It is very confusing for the bottom side of a block to act like a coin and for t
 * **Water** `boolean` _default: false_ If true, players inside this block will be swimming.
 * **Hurt** `direction table` _default: false_ If true, will hurt players that collide with the block from that direction.
 * **Foreground** `boolean` _default: false_ If true, this block will be in front of things.
+* **Bounce** `direction table` _default: false_ If true, the player will bounce from that/those direction(s).
 
 ***
 
 * **Triggerable** `boolean` _default: false_ If true, this block will be able to receive a signal from the animatedtiletrigger entity to begin animating.
 * **FrameDuraiton** `decimal (seconds/frame)` _default: 0.0_ The length, in seconds, that this block should use its current graphic before advancing to its next frame.
 * **NextFrame** `string` _default: ""_ The name of the tile to change to. When this happens, this tile will no longer exist and an instance of the specified tile will replace it -- including all the properties.
+* **Switchable**:`boolean` _default: false_ If true, this block will turn into its next frame.
+* **Switchback**: `string` _default: ""_ The tile will turn into this when the switch is no longer in effect.
+* **Switchtype**: `string` _default: ""_ What makes this switch tick? "pswitch"? "onoffblock"? "exclamationswitch(es)"? 
 
 ***
 
