@@ -23,6 +23,7 @@ It is very confusing for the bottom side of a block to act like a coin and for t
 * **Hurt** `direction table` _default: false_ If true, will hurt players that collide with the block from that direction.
 * **Foreground** `boolean` _default: false_ If true, this block will be in front of things.
 * **Bounce** `direction table` _default: false_ If true, the player will bounce from that/those direction(s).
+* **Kill** `direction table` _default: false_ If true, will outright destroy an unprotected player when they come in contact akin to that of the hurt block.
 
 ***
 
@@ -32,6 +33,7 @@ It is very confusing for the bottom side of a block to act like a coin and for t
 * **Switchable**:`boolean` _default: false_ If true, this block will turn into its next frame.
 * **Switchback**: `string` _default: ""_ The tile will turn into this when the switch is no longer in effect.
 * **Switchtype**: `string` _default: ""_ What makes this switch tick? "pswitch"? "onoffblock"? "exclamationswitch(es)"? 
+* **NoMercy**: `boolean` _default: false_ If true, hurt/kill blocks will harm player without any bias (Example: A starman has no effect in say, extremely hot lava.)
 
 ***
 
