@@ -38,6 +38,7 @@ It is very confusing for the bottom side of a block to act like a coin and for t
 * **Switchtype**: `string` _default: ""_ What makes this switch tick? "pswitch"? "onoffblock"? "exclamationswitch(es)"? 
 * **NoMercy**: `boolean` _default: false_ If true, hurt/kill blocks will harm player without any bias (Example: A starman has no effect in say, extremely hot lava.)
 * **BumpTarget** `string` _default: ""_ The tile the bumped tile will turn into.
+* **DropThrough** `boolean` _default: false_ If true, Mario can hold against the direction of what would be a solid and go through. (Example, dropping through a platform to get to a lower ledge.)
 
 ***
 
