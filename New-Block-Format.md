@@ -9,7 +9,9 @@ It is very confusing for the bottom side of a block to act like a coin and for t
 * **BaseImage** `string` _default: ""_ If not defined, will look for a graphic that corresponds to the filename of the tile. If this references a filename other than itself, it will look for that.
 * **OffsetX** `number` _default: 0_ The x coordinate of the tile's graphic position in BaseImage.
 * **OffsetY** `number` _default: 0_ The y coordinate of the tile's graphic position in BaseImage.
+
 ***
+
 * **Solid** `direction table` _default: true_ If true, things will collide with this block's face. If a given face is marked as non-solid the player will be able to enter the block from that direction. Once inside the block, the player will be able to leave from any direction. Setting the left side to be non-solid and the right to be solid will allow the player to walk through it from left to right but will prevent him from re-entering from the right.
 * **Visible** `boolean` _default: true_ If false, this block will not be visible but will retain its other properties.
 * **Breakable** `direction table` _default: false_ If true, super mario and koopa shells will destroy this block on this face.
@@ -20,10 +22,14 @@ It is very confusing for the bottom side of a block to act like a coin and for t
 * **Water** `boolean` _default: false_ If true, players inside this block will be swimming.
 * **Hurt** `direction table` _default: false_ If true, will hurt players that collide with the block from that direction.
 * **Foreground** `boolean` _default: false_ If true, this block will be in front of things.
+
 ***
+
 * **Triggerable** `boolean` _default: false_ If true, this block will be able to receive a signal from the animatedtiletrigger entity to begin animating.
 * **FrameDuraiton** `decimal (seconds/frame)` _default: 0.0_ The length, in seconds, that this block should use its current graphic before advancing to its next frame.
 * **NextFrame** `string` _default: ""_ The name of the tile to change to. When this happens, this tile will no longer exist and an instance of the specified tile will replace it -- including all the properties.
+
 ***
+
 * ~~**Platform**~~ This property could be reduced to the solid property.
 * ~~**Bridge**~~ This property could be remade with triggers.
