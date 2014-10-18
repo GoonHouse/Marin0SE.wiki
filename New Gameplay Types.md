@@ -4,7 +4,7 @@ Types of gameplay that a level can go through:
 ***
 **Oddjob**: All about finding various trinkets and reaching quotas, you do not have to do all the oddjobs at once to obtain the category's medal:
 
-* _Red Coins_: Five in a level, can be found floating around or possibly in existing blocks.
+* _Red Coins_: Five in a level, can be found floating around possibly anywhere.
 * _Trophy_: Hidden in an exclusive to the mode invisible block who knows where.
 * _Coin Quota_: "You pay this much."
 * _Score Quota_: Meet the bar, destroy enemies, rake in the points!
