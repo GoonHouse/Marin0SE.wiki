@@ -8,6 +8,6 @@ Types of gameplay that a level can go through:
 * _Trophy_: Hidden in an exclusive to the mode invisible block who knows where.
 * _Coin Quota_: "You pay this much."
 * _Score Quota_: Meet the bar, destroy enemies, rake in the points!
-* _Ascetic_: Intense self-discipline action! Minimal points, do not pass the low bar; for sake of not forcing a player to wait at the end, the time/fireworks bonus will not be counted against this.
+* _Ascetic_: Intense self-discipline action! Minimal points, do not pass the low bar; for sake of not forcing a player to wait at the end, the time/fireworks bonus will not be counted against the player.
 
 No midpoints, the player is to do it in a single. A death means that previous run is forfeited.
