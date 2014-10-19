@@ -190,7 +190,7 @@ So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and 
 		* **WiggleTime** `decimal (seconds)` How long before waking up the enemy will wiggle
 		* **WiggleDelay** `decimal (seconds)` Time between each wiggler
 		* **ChaseMarioOnWakeup** `boolean` Whether the enemy might walk right if Mario is to its right on wake up
-	* `squid` Moves down first, then towards player and up. Think those squids.
+	* `squid` Moves down first, then towards player and up. Bloopers showcase this movement.
 		* **SquidFallSpeed** `decimal` Speed at which this enemy moves down (Phase 1)
 		* **SquidXSpeed** `decimal` Speed at which this enemy moves right and left (Phase 2)
 		* **SquidUpSpeed** `decimal` Speed at which this enemy moves up (Phase 2)
@@ -202,4 +202,8 @@ So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and 
 	* `verticalwiggle` Goes up and down within a margin. Think Cheep Cheep.
 		* **VerticalWiggleDistance** `blocks` How far this enemy will wiggle downwards
 		* **VerticalWiggleSpeed** `decimal (blocks/second)` How fast this enemy wiggles up and down
+	* `flytime` Smoothly moves from end to end like a patrolling Koopa Paratroopa.
+		* **flyingtime** `blocks` How long it'll take to go the distance.
+		* **flyingdisx** `blocks` How far this enemy will fly from origin horizontally.
+		* **flyingdisy** `blocks` How far this enemy will fly from origin vertically.
 
