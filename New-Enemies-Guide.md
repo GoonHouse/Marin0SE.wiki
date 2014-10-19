@@ -2,7 +2,7 @@
 A majority of this content is wholesale lifted from [Trosh's Mari0 SE Documentation](http://guegan.de/mari0doc/custom_enemies.php), we're just "forking" it so that we can patch in the undocumented content.
 
 # Introduction
-When creating Mari0:SE mappacks, you can add custom enemies. The files used for those must be added in the folder `_mappack_/enemies/`
+When creating Mari0:SE mappacks, you can add custom enemies. The files used for those must be added in the folder **_mappack_/enemies/**
 
 For each enemy, which can go from a plant to a full-fledged missile pumping helicopter (I guess), you need one **_enemy_.json** file and you can have one **_enemy_.png** which will correspond to the graphics of this enemy.
 
