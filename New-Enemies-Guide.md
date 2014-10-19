@@ -10,23 +10,29 @@ On windows, `Right click > new > text document` to create a new file. Make sure 
 
 This is how you write the parameters for the enemy: **enemies/_enemy_.json**
 ```json
-base=value //get parameters from the existing enemy called value
+base=enemyname_to_inherit_from
 {
-    "parameter": value, //integer, boolean, decimal
-    "parameter": "value", //text
-    "parameter": [value, value] //array
+    "string_parameter": "stringvalue",
+    "integer_parameter": 1,
+    "boolean_parameter": false,
+    "decimal_parameter": 19.93,
+    "array_parameter": ["arrays can contain any data type", 300, true, 0.2],
+    "_comment": "If you need to leave a comment, just use this parameter name.",
+    "_comment": "Duplicate parameters over-write the previous value by that name.",
+    "object_parameter": {
+        "sub_parameter": 4,
+        "_comment": "You can put more json as a value to have more named parameters as children to an attribute.",
+        "_comment": "Object parameters are not utilized anywhere at the moment, though.",
+        "string_parameter": "This won't overwrite the value 'stringvalue' above because it's nested in object_parameter"
+    },
+    "_comment": "The last value in a json node, unlike lua, cannot have a comma after it."
 }
 ```
-Once you have edited the .json file and reloaded the mappack, the enemy will be displayed in `editor > tiles > enemies`.
+You only need to specify **base** at the beginning if your enemy is to inherit all the properties of another enemy and manually overwrite other attributes. **Overwriting existing enemies in your mappack may have unforeseen consequences.** Once you have edited the .json file and reloaded the mappack, the enemy will be displayed in `editor > tiles > enemies`. If your .json is causing crashes, try using [this json validator](http://jsonlint.com/) to find what's wrong. Make sure you leave out the `base=value` when validating or it will instantly cause an error.
 
 # Graphics
-The magic happens in **_enemy_.json**: this is where the entity goes from useless picture to interacting enemy. For a start make sure the image is used correctly; place the frames you need side by side in **_enemy_.png**, with the exact same width. You must use the QuadCount parameter if your **_enemy_.png** is made up of several sprites
-**_enemy_.json**
-```json
-{
-    "quadcount": n
-}
-```
+The magic happens in **_enemy_.json**: this is where the entity goes from useless picture to interacting enemy. For a start make sure the image is used correctly; place the frames you need side by side in **_enemy_.png**, with the exact same width. You must use the QuadCount parameter if your **_enemy_.png** is made up of several sprites. **_enemy_.json:** `"quadcount": n`
+
 So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and four _25px_-wide frames will be loaded. Use the animation parameters to control how the images(s) is/are displayed. _mirror_ and _none_ `animationtypes` require only one image for normal-state animation. [Examples](http://guegan.de/mari0doc/custom_enemies.php#exgraphics)
 
 * **QuadCount** `integer` Number of frames in **_enemy_.png**. Defaults to 1
