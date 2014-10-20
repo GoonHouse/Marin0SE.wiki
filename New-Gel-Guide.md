@@ -34,3 +34,4 @@ elseif i == 5 then
 ```
 * **/mario.lua:movement(dt)** If your gel impacts movement like blue or orange does, you should consider altering this, otherwise, you'll probably be fine.
 * **/game.lua:getTile()** If you modify properties where your gel changes whether a portal can be shot, consider messing with this.
+* **/game.lua:shootportal()** The above will test if you can even begin to fire your portal gun, this will check if a portal will deploy on a block.
