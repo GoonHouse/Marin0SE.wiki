@@ -4,7 +4,7 @@ Types of gameplay that a level can go through:
 ***
 **Oddjob**: All about finding various trinkets and reaching quotas, you do not have to do all the oddjobs at once to obtain the category's medal:
 
-* _Red Coins_: Have you found the 1~5 in a level in regular play? We need those here.
+* _Red Coins_: Have you found the 1~5 in a level? We need those here.
 * _Trophy_: Hidden somewhere exclusive to the mode, can not find in regular play.
 * _Coin Quota_: "You pay this much."
 * _Score Quota_: Meet the bar, destroy enemies, rake in the points!
