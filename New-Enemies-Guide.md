@@ -128,7 +128,6 @@ So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and 
 * **ResistsFire** `boolean` Makes this enemy immune to Mario's fireballs
 * **ResistsStar** `boolean` Makes this enemy immune to starred Mario
 * **Rideable** `boolean` Mario can ride on top of Enemy
-* **Ridekiller** `boolean` I don't know what this is, Hammy.
 * **ResistsSpikes** `boolean` Makes this enemy immune to spikes (tile property)
 * **Bounces** `boolean` Whether this enemy will bounce every time it hits the floor
 * **BounceForce** `decimal (blocks/second)` How strong each bounce will make the enemy fly up
