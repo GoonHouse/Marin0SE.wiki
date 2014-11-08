@@ -212,3 +212,7 @@ So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and 
 #Sort
 
 * "chasemarioonwakeup": true,
+"jumps": true,
+	"jumptime": 0.5,
+	"jumpforce": 8,
+	"jumpforcedown": 3
