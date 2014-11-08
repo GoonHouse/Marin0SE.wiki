@@ -132,7 +132,7 @@ So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and 
 * **ResistsSpikes** `boolean` Makes this enemy immune to spikes (tile property)
 * **Bounces** `boolean` Whether this enemy will bounce every time it hits the floor
 * **BounceForce** `decimal (blocks/second)` How strong each bounce will make the enemy fly up
-* **doesntflyawayonfireball** 'boolean' Doesn't do the death animation when hit with a fireball.
+* **doesntflyawayonfireball** `boolean` Doesn't do the death animation when hit with a fireball.
 
 ## Stomp
 * **StompComboSuppressor** `boolean` These enemies won't add to the player's combo of jumping on top of many enemies in a row
