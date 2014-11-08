@@ -211,9 +211,9 @@ So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and 
 
 #Sort
 
-* "chasemarioonwakeup": true,
-*"jumps": true,
-	*"jumptime": 0.5,
-	*"jumpforce": 8,
-	*"jumpforcedown": 3
-*"doesdamagetype": "shell",
+* **chasemarioonwakeup** boolean,
+* **jumps** `boolean` Makes the enemy jump.
+* **jumptime** `value` How much time it takes before it jumps.
+* **jumpforce** `value` How high enemy the will jump.
+* **jumpforcedown** `value` Something to do with jumping through the ground. Lower = Dropping, Higher = No dropping
+* **doesdamagetype** `value`
