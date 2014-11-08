@@ -208,3 +208,7 @@ So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and 
 		* **flyingtime** `blocks` How long it'll take to go the distance.
 		* **flyingdisx** `blocks` How far this enemy will fly from origin horizontally.
 		* **flyingdisy** `blocks` How far this enemy will fly from origin vertically.
+
+#Sort
+
+* "chasemarioonwakeup": true,
