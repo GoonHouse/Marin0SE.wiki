@@ -18,6 +18,7 @@ We use middleclass, so here are some docs on how to use it well.
 
 ## Shader Information
 * [newShader](http://www.love2d.org/wiki/love.graphics.newShader)
+* [Example Implementations](https://github.com/mattdesl/lwjgl-basics/wiki/ShaderLesson6)
 * [Shader Vars](http://www.love2d.org/wiki/Shader_Variables)
 * [GLSL Specs](https://www.opengl.org/registry/doc/GLSLangSpec.Full.1.20.8.pdf)
 * [GLSL Data Types](https://www.opengl.org/wiki/Data_Type_(GLSL))
