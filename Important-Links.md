@@ -27,3 +27,4 @@ We use middleclass, so here are some docs on how to use it well.
 * [Texture Info](http://www.lwjgl.org/wiki/index.php?title=GLSL_Tutorial:_Texturing) This isn't directly relevant, but it will help compliment the above tutorial when translating things to love's implementation of GLSL.
 * [Shader Debugging](http://en.wikibooks.org/wiki/GLSL_Programming/Blender/Debugging_of_Shaders)
 * [HSL & RGB Snippet](https://www.opengl.org/discussion_boards/showthread.php/163026-Saturation-and-Hue-in-GLSL?p=1151688&viewfull=1#post1151688)
+* [Shader Library For Porting](http://www.geeks3d.com/geexlab/shader_library.php)
