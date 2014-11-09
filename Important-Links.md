@@ -28,3 +28,4 @@ We use middleclass, so here are some docs on how to use it well.
 * [Shader Debugging](http://en.wikibooks.org/wiki/GLSL_Programming/Blender/Debugging_of_Shaders)
 * [HSL & RGB Snippet](https://www.opengl.org/discussion_boards/showthread.php/163026-Saturation-and-Hue-in-GLSL?p=1151688&viewfull=1#post1151688)
 * [Shader Library For Porting](http://www.geeks3d.com/geexlab/shader_library.php)
+* [Example Palette Implementation](http://gamedev.stackexchange.com/questions/43294/creating-a-retro-style-palette-swapping-effect-in-opengl/43313#43313)
