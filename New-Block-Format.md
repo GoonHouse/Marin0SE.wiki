@@ -12,7 +12,7 @@ It is very confusing for the bottom side of a block to act like a coin and for t
 * **TilePalette** `array?` _default: nil?_ The palette set(s) that this tile can access and use.
 * **FlipX** `boolean` _default: false Flips the graphic being pulled by its X axis.
 * **FlipY** `boolean` _default: false Flips the graphic being pulled by its Y axis.
-* **Rotate** `0,90,180,270` _default: 0_ Rotates the graphic.
+* **Rotate** `number` _default: 0_ Rotates the graphic a factor of 90.
 
 ***
 
