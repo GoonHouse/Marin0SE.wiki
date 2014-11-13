@@ -9,7 +9,10 @@ It is very confusing for the bottom side of a block to act like a coin and for t
 * **BaseImage** `string` _default: ""_ If not defined, will look for a graphic that corresponds to the filename of the tile. If this references a filename other than itself, it will look for that.
 * **OffsetX** `number` _default: 0_ The x coordinate of the tile's graphic position in BaseImage.
 * **OffsetY** `number` _default: 0_ The y coordinate of the tile's graphic position in BaseImage.
-* **TilePalette* `array?` _default: nil?_ The palette set(s) that this tile can access and use.
+* **TilePalette** `array?` _default: nil?_ The palette set(s) that this tile can access and use.
+* **FlipX** `boolean` _default: false Flips the graphic being pulled by its X axis.
+* **FlipY** `boolean` _default: false Flips the graphic being pulled by its Y axis.
+* **Rotate** `0,90,180,270` _default: 0_ Rotates the graphic.
 
 ***
 
