@@ -132,13 +132,25 @@ So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and 
 * **Bounces** `boolean` Whether this enemy will bounce every time it hits the floor
 * **BounceForce** `decimal (blocks/second)` How strong each bounce will make the enemy fly up
 * **doesntflyawayonfireball** `boolean` Doesn't do the death animation when hit with a fireball.
+* **breaksblocks** `boolean`
+* **breakblockside** `string`  What side(s) to break.
+
+* **customtimer** `array` Put arrays in the array, the first slot is the delay, the second one is the action, the third one are the arguments
+	ACTIONS
+	`bounce`
+	`playsound`
+	`setframe`
+	`set[PARAMETER HERE]` 
+	`reverse[PARAMETER HERE]`   (turns positive to negative and negative to positive)
+	`add[PARAMETER HERE]`
+	`multiply[PARAMETER HERE]`  
 
 ## Stomp
 * **StompComboSuppressor** `boolean` These enemies won't add to the player's combo of jumping on top of many enemies in a row
 * **Stompable** `boolean` Whether this enemy can be stomped
 	* **StompAnimation** `boolean` Whether the enemy changes to stompedframe when stomped
 	* **StompAnimationTime** `decimal` Duration of StompedFrame
-	* **StompedFrame** `integer` 1-indexed frame used when stomped
+	* **StompedFrame** 'integer` 1-indexed frame used when stomped
 	* **KilledByBoxes** `boolean` Makes this enemy stompable by cubes (doesn't require Stompable to be true)
 
 ## Shell
@@ -146,8 +158,32 @@ So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and 
 * **SmallMovement** `text` When stomped and a ShellAnimal, enemy will change to this enemy type
 * **SmallSpeed** `decimal (blocks/second)` Speed when getting kicked or changing directions
 
+## Transformations
+* **transforms** `boolean` Whether this enemy can transform into something else or not.
+* **transformsinto** `string` The destination enemy of this transformation.
+* **tranformtriggers** `array`
+	`rightcollide`
+	`leftcollide`
+	`ceilcollide`
+	`globalcollide`
+	`collide`
+	`death`
+	`shot`
+	`lifetime`
+	`playernear`
+	`playernotnear`
+	`seen`
+	`notSeen`
+* **transformsintorandoms** `array`
+* **transformpassedparameters** `array` Parameters that get passed on once the enemy transforms.
+* **transformtriggerobjectcollide** `string` Transforms when it collides with an object.
+* **transformtriggerenemycollide** `string` Transforms when it collides with an enemy.
+* **playerneardist** `integer` Enemy will transform when player is this near (horizontal).
+* **playerneardist** `array` Same as above, but you can select a region. set up array like this: [x, y, width, height]
+
 # Spawning
 * **SpawnsEnemy** `text` If this has a value, then this enemy will spawn that enemy according to the following parameters:
+* **SpawnsEnemyRandoms** 'array' Spawns a random enemy.
 * **SpawnEnemyDelays** `decimal array (seconds)` A list of delays from which a random one is chosen every time
 * **ThrowQuadOffset** `integer` How much to add to the used quad (If your usual cycle is 1-2-1-2 and you want it to be 3-4-3-4 for the throwing, this is 2!) - this means the throw animation is of the same format as the normal animation
 * **ThrowPrepareTime** `decimal` Amount of time before the actual throw that the throwquad is used
@@ -167,6 +203,8 @@ So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and 
 
 # Movement
 * **Movement** `text` Movement type
+	* **chasetime** `decimal` Time it takes before an enemy
+	* **chasespeed** 'decimal' Speed that enemy travels after the above is met.
 * **MovementRandoms** `text array` Movement types of which a random one is chosen (Overrides Movement)
 	* `none`
 	* `truffleshuffle` Moves left and right. Think Goombas.
@@ -185,7 +223,9 @@ So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and 
 		* **InactiveOnRetracted** `boolean` Whether the enemy loses spawn and kill properties while retracted
 	* `follow` Follows Mario. Think Lakitu.
 		* **followspace** `decimal (blocks)` The enemy will try to stay inside this many blocks from the player
+		* **followspeed** `decimal` How fast the enemy will follow you(if movement is set to "follow")
 		* **DistanceTime** `decimal` Multiplied with the player speed to estimate where the player will be in this many seconds, that position is actually used then
+		* **nofollowspeedup** `boolean`   Enemy the enemy's movement is "follow" it won't speed up when the player is far.
 	* `shell` Slides all over the place. Think stomped Koopas.
 		* **WakesUp** `boolean` Whether this enemy returns to initial state
 		* **ResetTime** `decimal (seconds)` How long until this enemy wakes up from its shell
@@ -217,3 +257,16 @@ So if your picture is _100px_ wide and you have four frames, set `n` to _4_ and 
 * **jumpforce** `value` How high enemy the will jump.
 * **jumpforcedown** `value` Something to do with jumping through the ground. Lower = Dropping, Higher = No dropping
 * **doesdamagetype** `value`
+
+#Unsorted Additional Properties
+* **health** `integer` Health, decreased when shot or stomped.
+* **shothealth** `integer` Health, shot exclusive.
+* **stomphealth** `integer` Health, stomp exclusive.
+* **staticIfSeen** `boolean` Becomes static when player faces the enemy.
+* **staticIfNotSeen** `boolean` Opposite of above.
+* **rotatetowardsplayer** `boolean` Faces player in all directions.
+* **givecoinwhenstomped** `boolean` Adds a coin directly to the player's coin count when stomped.
+* **givecoinwhenshot** `boolean` Adds a coin directly to the player's coin count when shot.
+* **shotjumpforce** `decimal` Shot jumpforce
+* **shotspeedx** `decimal` Shot speedx
+* **fallswhenstomped** `boolean` Falls when stomped, even if it has a stomped frame.
