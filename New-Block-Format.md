@@ -27,6 +27,7 @@ It is very confusing for the bottom side of a block to act like a coin and for t
 * **Grate** `direction table` _default: false_ If true, portals will be able to enter and leave through faces set as grates.
 * **Water** `boolean` _default: false_ If true, players inside this block will be swimming.
 * **Hurt** `direction table` _default: false_ If true, will hurt players that collide with the block from that direction.
+* **Background** `boolean` _default: false_ If true, this block will be behind the majority, if not all, objects.
 * **Foreground** `boolean` _default: false_ If true, this block will be in front of things.
 * **Bounce** `direction table` _default: false_ If true, the player will bounce from that/those direction(s).
 * **Kill** `direction table` _default: false_ If true, will outright destroy an unprotected player when they come in contact akin to that of the hurt block.
