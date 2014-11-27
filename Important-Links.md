@@ -15,6 +15,7 @@ We use middleclass, so here are some docs on how to use it well.
 * [Metamethods](https://github.com/kikito/middleclass/wiki/Metamethods)
 * [Mixins](https://github.com/kikito/middleclass/wiki/Mixins)
 * [Naming Conventions](https://github.com/kikito/middleclass/wiki/Naming-Conventions)
+* [Wikipedia Extended Examples](http://en.wikipedia.org/wiki/Module:Middleclass)
 
 ## Shader Information
 * [newShader](http://www.love2d.org/wiki/love.graphics.newShader)
