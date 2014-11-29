@@ -7,6 +7,10 @@
 # Documents That Are Missing from LoveWiki
 Some resources are missing/hard to find on the love wiki, so here's this.
 
+## Loveframes
+We installed a GUI system, so here's how to use it.
+* [loveframes docs](http://nikolairesokav.com/projects/loveframes/docs)
+
 ## Middle Class
 We use middleclass, so here are some docs on how to use it well.
 * [Quick Example](https://github.com/kikito/middleclass/wiki/Quick-Example)
