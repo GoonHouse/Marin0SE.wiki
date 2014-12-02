@@ -4,6 +4,9 @@
 * [Great Big Mod List](http://forum.stabyourself.net/viewtopic.php?f=13&t=3594)
 * [Valve Developer Wiki](https://developer.valvesoftware.com/wiki/Trigger_changelevel) a lot of the map entities are modeled after how they're handled in source engine games.
 
+# Things to Consider
+* [Texture Packer](https://github.com/abigpotostew/love-texturepacker) to merge a bunch of images together into one giant image to make the engine go faster.
+
 # Documents That Are Missing from LoveWiki
 Some resources are missing/hard to find on the love wiki, so here's this.
 
