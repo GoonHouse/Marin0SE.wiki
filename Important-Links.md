@@ -6,6 +6,7 @@
 
 # Things to Consider
 * [Texture Packer](https://github.com/abigpotostew/love-texturepacker) to merge a bunch of images together into one giant image to make the engine go faster.
+* [Hardon Collider](https://vrld.github.io/HardonCollider/index.html) if we want to uproot the physics engine and put in a new one, we can consider this one.
 
 # Documents That Are Missing from LoveWiki
 Some resources are missing/hard to find on the love wiki, so here's this.
