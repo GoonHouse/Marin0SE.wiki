@@ -1,5 +1,5 @@
 # Overview
-Maurice thought it was more important to brokenly implement gravity gel than it was to implement water so here I am documenting important things while I did that.
+These are all the codepoints you need to touch in order to make your gel usable with everything in the game.
 
 # Important Codepoints
 * **/variables.lua:numgeltypes** If you don't increment this, then your new gel won't get drawn. That would be terrible!
